@@ -1,0 +1,168 @@
+/* ==========================================================================
+   RIZQ AMER (رزق عامر) — Egyptian Heritage Luxury
+   Style System (HTML / CSS / JS Linked Architecture)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;500;600;700;800&family=PT+Mono&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block');
+
+:root {
+  --color-warm-cream: #F7F2E9;
+  --color-deep-brown: #493426;
+  --color-deep-brown-hover: #3b2a1f;
+  --color-elegant-gold: #B89A68;
+  --color-gold-hover: #a38555;
+  --color-soft-beige: #E8DDCC;
+  --color-pure-white: #FFFFFF;
+  --color-surface: #F7F2E9;
+  --color-surface-dim: #E8DDCC;
+  --color-surface-bright: #FEF9F0;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F8F3EA;
+  --color-surface-container: #F2EDE4;
+  --color-surface-container-high: #E8DDCC;
+  --color-outline: #81756E;
+  --color-outline-variant: #D3C4BC;
+  --color-text-main: #1D1C16;
+  --color-text-muted: #4F453F;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+}
+
+body {
+  background-color: var(--color-warm-cream);
+  color: var(--color-text-main);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Material Symbols alignment */
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface-container);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-elegant-gold);
+}
+
+/* Drawer Transitions */
+#cart-drawer {
+  transition: opacity 0.25s ease-in-out;
+}
+#cart-drawer.hidden {
+  display: none;
+}
+#cart-drawer-panel {
+  transform: translateX(100%);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+#cart-drawer:not(.hidden) #cart-drawer-panel {
+  transform: translateX(0);
+}
+
+/* Modals */
+.modal-backdrop {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+.modal-content {
+  animation: scaleUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Toast Notification */
+#toast-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+.toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--color-deep-brown);
+  color: #ffffff;
+  padding: 14px 20px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  border-right: 4px solid var(--color-elegant-gold);
+  font-size: 14px;
+  font-weight: 600;
+  animation: slideToast 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  max-width: 380px;
+}
+@keyframes slideToast {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Active navigation link indicator */
+.nav-link-active {
+  color: var(--color-deep-brown) !important;
+  border-bottom: 2px solid var(--color-elegant-gold);
+  padding-bottom: 4px;
+  font-weight: 700;
+}
+
+/* Card hover luxury effect */
+.luxury-card {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
+}
+.luxury-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -8px rgba(73, 52, 38, 0.12);
+  border-color: var(--color-elegant-gold);
+}
