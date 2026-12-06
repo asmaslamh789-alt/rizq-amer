@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>رزق عامر | RIZQ AMER — أصالة مصرية وأناقة تليق بيك</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'warm-cream': '#F7F2E9',
+            'deep-brown': '#493426',
+            'elegant-gold': '#B89A68',
+            'soft-beige': '#E8DDCC',
+            'pure-white': '#FFFFFF',
+            'accent': '#B89A68',
+            'success': '#2E5E4E',
+            'warning': '#9A6B22',
+            'light-primary': '#493426',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#584233',
+            'light-on-primary-container': '#FFFFFF',
+            'light-secondary': '#735A2E',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#E8DDCC',
+            'light-on-secondary-container': '#493426',
+            'light-tertiary': '#283C3E',
+            'light-on-tertiary': '#FFFFFF',
+            'light-error': '#BA1A1A',
+            'light-on-error': '#FFFFFF',
+            'light-background': '#F7F2E9',
+            'light-on-background': '#1D1C16',
+            'light-surface': '#F7F2E9',
+            'light-surface-dim': '#E8DDCC',
+            'light-surface-bright': '#FEF9F0',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F8F3EA',
+            'light-surface-container': '#F2EDE4',
+            'light-surface-container-high': '#E8DDCC',
+            'light-surface-container-highest': '#DDD1BE',
+            'light-on-surface': '#1D1C16',
+            'light-surface-variant': '#E8DDCC',
+            'light-on-surface-variant': '#4F453F',
+            'light-outline': '#81756E',
+            'light-outline-variant': '#D3C4BC',
+            'light-inverse-surface': '#32302B',
+            'light-inverse-on-surface': '#F7F2E9',
+            'light-scrim': '#000000',
+          },
+          fontFamily: {
+            'display': ['"Amiri"', 'serif'],
+            'headline': ['"Amiri"', 'serif'],
+            'title': ['"Cairo"', 'sans-serif'],
+            'body': ['"Cairo"', 'sans-serif'],
+            'label': ['"Cairo"', 'sans-serif'],
+            'mono': ['"PT Mono"', 'monospace'],
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Linked CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Announcement Bar -->
+  <div class="bg-light-primary text-light-on-primary py-2 px-3 sm:px-6 text-center text-xs sm:text-sm font-label leading-relaxed">
+    <p>تشكيلة الموسم الجديد وصلت · كفر الشيخ - أبراج الصيانة · جميع الموديلات تُباع كطقم كامل من قطعتين</p>
+  </div>
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 h-16 lg:h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <span class="w-9 h-9 lg:w-10 lg:h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center font-display text-lg lg:text-xl font-bold">ر</span>
+        <div class="flex flex-col">
+          <span class="font-display text-lg lg:text-xl font-bold text-light-primary leading-none">رزق عامر</span>
+          <span class="font-mono text-[10px] lg:text-xs text-light-on-surface-variant leading-none mt-1">RIZQ AMER</span>
+        </div>
+      </a>
+
+      <!-- Primary Navigation (Desktop & Laptop) -->
+      <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-6 xl:gap-8 whitespace-nowrap">
+        <a href="index.html" class="font-label text-sm xl:text-base text-light-primary font-semibold hover:text-elegant-gold transition-colors">الرئيسية</a>
+        <a href="catalog.html" class="font-label text-sm xl:text-base text-light-on-surface-variant hover:text-light-primary transition-colors">المتجر والكتالوج</a>
+        <a href="#bespoke-atelier" class="font-label text-sm xl:text-base text-light-on-surface-variant hover:text-light-primary transition-colors">تفصيل على المقاس</a>
+        <a href="#why-us" class="font-label text-sm xl:text-base text-light-on-surface-variant hover:text-light-primary transition-colors">عن رزق عامر</a>
+        <a href="#footer" class="font-label text-sm xl:text-base text-light-on-surface-variant hover:text-light-primary transition-colors">تواصل معنا</a>
+      </nav>
+
+      <!-- Global Actions -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <a href="catalog.html" aria-label="بحث في المتجر" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">search</span>
+        </a>
+
+        <!-- Cart Button -->
+        <button type="button" id="open-cart-btn" aria-label="سلة التسوق" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">shopping_bag</span>
+          <span id="cart-count-badge" class="absolute -top-0.5 -left-0.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-xs tabular-nums font-bold">0</span>
+        </button>
+
+        <!-- Mobile & Tablet Menu Hamburger Button -->
+        <button type="button" onclick="toggleMobileMenu()" aria-label="القائمة" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors">
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile & Tablet Navigation Dropdown -->
+    <div id="mobile-nav-menu" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-4 sm:px-6 py-4 flex flex-col gap-2 shadow-md">
+      <a href="index.html" class="font-label text-base text-light-primary font-bold py-2 px-2 rounded bg-light-surface-container-low">الرئيسية</a>
+      <a href="catalog.html" class="font-label text-base text-light-on-surface-variant hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low">المتجر والكتالوج</a>
+      <a href="#bespoke-atelier" onclick="toggleMobileMenu()" class="font-label text-base text-light-on-surface-variant hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low">تفصيل على المقاس</a>
+      <a href="#why-us" onclick="toggleMobileMenu()" class="font-label text-base text-light-on-surface-variant hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low">عن رزق عامر</a>
+      <a href="#footer" onclick="toggleMobileMenu()" class="font-label text-base text-light-on-surface-variant hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low">تواصل معنا</a>
+      <a href="tel:01013350062" class="mt-2 py-2.5 px-3 rounded bg-light-primary text-light-on-primary font-label text-sm font-bold flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-base">call</span>
+        <span dir="ltr">01013350062</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section (Balanced for Laptop Viewport & Mobile) -->
+    <section class="relative bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-8 sm:py-12 lg:py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-4 sm:gap-5 z-10">
+          <span class="self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-elegant-gold"></span>
+            <span>أصالة مصرية.. وأناقة تليق بيك</span>
+          </span>
+
+          <div class="flex flex-col gap-2">
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-light-primary leading-tight text-balance">
+              طقم الجلابية البلدي المصري المتكامل
+            </h1>
+            <p class="font-headline text-xl sm:text-2xl lg:text-[28px] text-light-secondary leading-snug">
+              قطعتين معًا: جلابية خارجية ملونة + جلابية بيضاء داخلية
+            </p>
+          </div>
+
+          <p class="font-body text-sm sm:text-base lg:text-[17px] text-light-on-surface-variant text-pretty leading-relaxed">
+            في «رزق عامر» نُحيي وقار الزي المصري الأصيل. لا نبيع قطعًا منفردة؛ بل نُقدم لك طقمًا بلديًا كاملًا ومحبوكًا بعناية، من أقمشة القطن والكتان الطبيعي المريح، بتفصيل متقن في كفر الشيخ — عند أبراج الصيانة.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+            <a href="catalog.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded bg-light-primary text-light-on-primary font-label text-sm sm:text-base font-bold transition-colors hover:bg-light-primary-container shadow-sm">
+              <span>تسوق الأطقم الآن</span>
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_back</span>
+            </a>
+
+            <a href="#bespoke-atelier" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded border border-light-primary text-light-primary bg-transparent font-label text-sm sm:text-base font-semibold transition-colors hover:bg-light-secondary-container">
+              <span>تفصيل على مقاسك</span>
+            </a>
+          </div>
+
+          <!-- Trust highlights -->
+          <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-4 border-t border-light-outline-variant">
+            <div class="flex flex-col">
+              <span class="font-title text-xs sm:text-base font-bold text-light-primary">طقم قطعتين</span>
+              <span class="font-body text-[11px] sm:text-xs text-light-on-surface-variant leading-snug">خارجية + داخلية بيضاء</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-title text-xs sm:text-base font-bold text-light-primary">قطن مصري 100%</span>
+              <span class="font-body text-[11px] sm:text-xs text-light-on-surface-variant leading-snug">تهوية ونعومة فائقة</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-title text-xs sm:text-base font-bold text-light-primary">شحن ومعاينة</span>
+              <span class="font-body text-[11px] sm:text-xs text-light-on-surface-variant leading-snug">لكل محافظات مصر</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 relative aspect-[4/4] sm:aspect-[4/3] lg:aspect-[4/4.2] max-h-[380px] sm:max-h-[450px] lg:max-h-[520px] w-full rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-md">
+          <img src="WhatsApp Image 2026-12-02 at 9.22.07 PM.jpeg" alt="رجل مصري يرتدي طقم جلابية بلدي كامل من قطعتين" class="w-full h-full object-cover object-top">
+          <div class="absolute bottom-3 right-3 sm:bottom-4 sm:right-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg px-3 py-2 sm:px-4 sm:py-3 flex items-center gap-2.5 shadow-md">
+            <span class="w-2.5 h-2.5 rounded-full bg-success shrink-0"></span>
+            <div class="flex flex-col">
+              <span class="font-title text-xs sm:text-sm font-bold text-light-primary">طقم الصعيدي الفاخر</span>
+              <span class="font-body text-[11px] sm:text-xs text-light-on-surface-variant">متاح في فرع كفر الشيخ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections Showcase Banner -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-10 sm:py-14 lg:py-16">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7 sm:mb-10">
+        <div class="flex flex-col gap-1">
+          <h2 class="font-headline text-2xl sm:text-3xl font-bold text-light-primary">تشكيلات رزق عامر</h2>
+          <p class="font-body text-sm sm:text-base text-light-on-surface-variant">اختر التشكيلة المفضلة لديك واستمتع بأطقم بلدي متناسقة.</p>
+        </div>
+        <a href="catalog.html" class="font-label text-sm sm:text-base text-light-primary hover:text-elegant-gold inline-flex items-center gap-1.5 font-semibold self-start sm:self-auto">
+          <span>عرض الكتالوج بالكامل</span>
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_back</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        <a href="catalog.html" class="luxury-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-row sm:flex-col">
+          <div class="w-28 sm:w-full aspect-[3/4] sm:aspect-[4/3] bg-light-surface-container overflow-hidden shrink-0">
+            <img src="WhatsApp Image 2026-12-02 at 9.23.45 PM.jpeg" alt="أحدث الموديلات" class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105">
+          </div>
+          <div class="p-4 sm:p-5 flex flex-col justify-center gap-1 sm:gap-2">
+            <span class="font-label text-xs text-light-secondary font-bold">تشكيلة 2026</span>
+            <h3 class="font-title text-base sm:text-xl font-bold text-light-primary">تشكيلة وادي النيل</h3>
+            <p class="font-body text-xs sm:text-sm text-light-on-surface-variant">درجات رملية وبيج طبيعية مريحة للاستخدام اليومي.</p>
+          </div>
+        </a>
+
+        <a href="catalog.html" class="luxury-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-row sm:flex-col">
+          <div class="w-28 sm:w-full aspect-[3/4] sm:aspect-[4/3] bg-light-surface-container overflow-hidden shrink-0">
+            <img src="WhatsApp Image 2026-12-02 at 9.24.40 PM.jpeg" alt="الأكثر طلبًا" class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105">
+          </div>
+          <div class="p-4 sm:p-5 flex flex-col justify-center gap-1 sm:gap-2">
+            <span class="font-label text-xs text-light-secondary font-bold">الأكثر طلبًا</span>
+            <h3 class="font-title text-base sm:text-xl font-bold text-light-primary">تشكيلة الصعيدي الأصيل</h3>
+            <p class="font-body text-xs sm:text-sm text-light-on-surface-variant">اللون البني الداكن الوقور مع تفصيل متقن وواسع.</p>
+          </div>
+        </a>
+
+        <a href="catalog.html" class="luxury-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-row sm:flex-col sm:col-span-2 lg:col-span-1">
+          <div class="w-28 sm:w-full aspect-[3/4] sm:aspect-[4/3] bg-light-surface-container overflow-hidden shrink-0">
+            <img src="WhatsApp Image 2026-12-02 at 9.23.17 PM.jpeg" alt="الأعيان الملكي" class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105">
+          </div>
+          <div class="p-4 sm:p-5 flex flex-col justify-center gap-1 sm:gap-2">
+            <span class="font-label text-xs text-light-secondary font-bold">للمناسبات الرفيعة</span>
+            <h3 class="font-title text-base sm:text-xl font-bold text-light-primary">تشكيلة الأعيان الملكية</h3>
+            <p class="font-body text-xs sm:text-sm text-light-on-surface-variant">درجات كحلي ورمادي فحمية تعكس الهيبة والوقار.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section id="best-sellers" class="bg-light-surface-container-low border-y border-light-outline-variant py-10 sm:py-14 lg:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7 sm:mb-10">
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-2xl sm:text-3xl font-bold text-light-primary">الأكثر مبيعًا</h2>
+            <p class="font-body text-sm sm:text-base text-light-on-surface-variant">جميع الأطقم تُباع كاملة (جلابية خارجية + جلابية بيضاء داخلية).</p>
+          </div>
+          <a href="catalog.html" class="font-label text-sm sm:text-base text-light-primary hover:text-elegant-gold inline-flex items-center gap-1.5 font-semibold self-start sm:self-auto">
+            <span>تصفح المتجر بالكامل</span>
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_back</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6 items-stretch">
+          <!-- Product Card 1 -->
+          <article class="luxury-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full group">
+            <a href="product.html?id=1" class="block relative aspect-[3/4] bg-light-surface-container overflow-hidden">
+              <img src="WhatsApp Image 2026-12-02 at 9.23.45 PM.jpeg" alt="طقم جلابية الصعيدي الفاخر" class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105">
+              <span class="absolute top-2 right-2 sm:top-3 sm:right-3 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-light-primary text-light-on-primary font-label text-[10px] sm:text-xs">الأكثر مبيعًا</span>
+            </a>
+            <div class="p-2.5 sm:p-4 flex flex-col gap-1.5 sm:gap-2 flex-1">
+              <header class="flex flex-col gap-1">
+                <a href="product.html?id=1" class="hover:text-light-secondary">
+                  <h3 class="font-title text-sm sm:text-base lg:text-lg font-bold text-light-on-surface leading-snug line-clamp-2">طقم جلابية الصعيدي الفاخر</h3>
+                </a>
+                <p class="font-body text-[11px] sm:text-xs text-light-on-surface-variant">اللون: <strong class="text-light-primary">بني داكن</strong> <span class="hidden sm:inline">+ داخلية بيضاء</span></p>
+              </header>
+              <div class="flex items-center justify-between pt-1 mt-auto">
+                <span class="font-mono text-sm sm:text-base lg:text-lg text-light-primary font-bold tabular-nums">1,850 ج.م</span>
+                <span class="hidden sm:inline font-label text-[11px] text-light-on-surface-variant">M · L · XL · XXL</span>
+              </div>
+            </div>
+            <footer class="px-2.5 sm:px-4 pb-2.5 sm:pb-4 flex flex-col sm:grid sm:grid-cols-2 gap-1.5 sm:gap-2">
+              <button type="button" onclick="openQuickView(1)" class="px-2 sm:px-3 py-2 rounded border border-light-primary text-light-primary font-label text-xs sm:text-sm font-semibold hover:bg-light-secondary-container transition-colors">
+                معاينة سريعة
+              </button>
+              <button type="button" onclick="CartManager.addItem({ id: 1, name: 'طقم جلابية الصعيدي الفاخر', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCLN1fAK-SQmjPTbhD777luuJvuT6YCqMy1Cnl4RKHfxvlS7TEYkbLCUtzqVH51TlOEcrChnxfN4vM6yCDG1JXQ8gFKhzumK7QKB5gcY17f80moDdYvW3CBo3GvzKKYB-sgph_cDIB8Sc2rtthu_lJqYDD_1zfYYVuPdiUgsb3KTT0djsEtoOW7GQUHsJ9eEoekto1QnZdGsNdpY_CpEcmsVIHy24lCtIsdeCjZm7kKC7ajj7FfjBpgOg', price: 1850, color: 'بني داكن', size: 'L' })" class="px-2 sm:px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-xs sm:text-sm font-semibold hover:bg-light-primary-container transition-colors">
+                أضف للسلة
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="luxury-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full group">
+            <a href="product.html?id=2" class="block relative aspect-[3/4] bg-light-surface-container overflow-hidden">
+              <img src="WhatsApp Image 2026-12-02 at 9.24.13 PM.jpeg" alt="طقم جلابية النيل الكلاسيكي" class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105">
+              <span class="absolute top-2 right-2 sm:top-3 sm:right-3 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-light-primary text-light-on-primary font-label text-[10px] sm:text-xs">طقم قطعتين</span>
+            </a>
+            <div class="p-2.5 sm:p-4 flex flex-col gap-1.5 sm:gap-2 flex-1">
+              <header class="flex flex-col gap-1">
+                <a href="product.html?id=2" class="hover:text-light-secondary">
+                  <h3 class="font-title text-sm sm:text-base lg:text-lg font-bold text-light-on-surface leading-snug line-clamp-2">طقم جلابية النيل الكلاسيكي</h3>
+                </a>
+                <p class="font-body text-[11px] sm:text-xs text-light-on-surface-variant">اللون: <strong class="text-light-primary">بيج رملي</strong> <span class="hidden sm:inline">+ داخلية بيضاء</span></p>
+              </header>
+              <div class="flex items-center justify-between pt-1 mt-auto">
+                <span class="font-mono text-sm sm:text-base lg:text-lg text-light-primary font-bold tabular-nums">1,750 ج.م</span>
+                <span class="hidden sm:inline font-label text-[11px] text-light-on-surface-variant">M · L · XL · XXL</span>
+              </div>
+            </div>
+            <footer class="px-2.5 sm:px-4 pb-2.5 sm:pb-4 flex flex-col sm:grid sm:grid-cols-2 gap-1.5 sm:gap-2">
+              <button type="button" onclick="openQuickView(2)" class="px-2 sm:px-3 py-2 rounded border border-light-primary text-light-primary font-label text-xs sm:text-sm font-semibold hover:bg-light-secondary-container transition-colors">
+                معاينة سريعة
+              </button>
+              <button type="button" onclick="CartManager.addItem({ id: 2, name: 'طقم جلابية النيل الكلاسيكي', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCWrlkRIvMiW0j2MadmK4TWiZCDpRMV84D3L87ueDBQGW_31JZF-qdL4TA9N6JzyH4snUTd7IYVPNBquI14Ofh8-64DXEuZ64F7_-I6w1jA99W6AJIkGbgJZZLW6CFosWmA12ClK09Nyrc2u_K4Qk2-jeZ2Bo_KY_P9Y57qa4jxdzULhQItSfybX4uA6HylDgh6QXdxZK2436VhIaBFu4eDYTN69fqrUIQhaUgkVK7VaSiOZpwB', price: 1750, color: 'بيج رملي', size: 'L' })" class="px-2 sm:px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-xs sm:text-sm font-semibold hover:bg-light-primary-container transition-colors">
+                أضف للسلة
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="luxury-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full group">
+            <a href="product.html?id=3" class="block relative aspect-[3/4] bg-light-surface-container overflow-hidden">
+              <img src="WhatsApp Image 2026-12-02 at 9.22.07 PM.jpeg">
+              <span class="absolute top-2 right-2 sm:top-3 sm:right-3 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-light-primary text-light-on-primary font-label text-[10px] sm:text-xs">الأكثر مبيعًا</span>
+            </a>
+            <div class="p-2.5 sm:p-4 flex flex-col gap-1.5 sm:gap-2 flex-1">
+              <header class="flex flex-col gap-1">
+                <a href="product.html?id=3" class="hover:text-light-secondary">
+                  <h3 class="font-title text-sm sm:text-base lg:text-lg font-bold text-light-on-surface leading-snug line-clamp-2">طقم جلابية الأعيان الملكي</h3>
+                </a>
+                <p class="font-body text-[11px] sm:text-xs text-light-on-surface-variant">اللون: <strong class="text-light-primary">كحلي</strong> <span class="hidden sm:inline">+ داخلية بيضاء</span></p>
+              </header>
+              <div class="flex items-center justify-between pt-1 mt-auto">
+                <span class="font-mono text-sm sm:text-base lg:text-lg text-light-primary font-bold tabular-nums">1,950 ج.م</span>
+                <span class="hidden sm:inline font-label text-[11px] text-light-on-surface-variant">L · XL · XXL</span>
+              </div>
+            </div>
+            <footer class="px-2.5 sm:px-4 pb-2.5 sm:pb-4 flex flex-col sm:grid sm:grid-cols-2 gap-1.5 sm:gap-2">
+              <button type="button" onclick="openQuickView(3)" class="px-2 sm:px-3 py-2 rounded border border-light-primary text-light-primary font-label text-xs sm:text-sm font-semibold hover:bg-light-secondary-container transition-colors">
+                معاينة سريعة
+              </button>
+              <button type="button" onclick="CartManager.addItem({ id: 3, name: 'طقم جلابية الأعيان الملكي', img: 'https://lh3.googleusercontent.com/aida/ALJJyrA0X39mp-oYIGmfVKPbjE4t9u_uxL-jSMjTPqeappx-dPjgcwfkn63HzeQkkFSwSke-0chTUiH5kqvvEFnsdgO8aa8O0tE3KOBx92ZFrZNAyj08zM_qmRecB3XG-RsYMAw75gjunGyrY1UxKWKsaqmxhZRnyvwdWVUG1FarOEK_nk9-QyGiyISTIJxRS6LDexSaz03eCdtRjeDBtGReMxuwNCdomZIwn1GJCslbcSrE5xwYenHJ', price: 1950, color: 'كحلي', size: 'L' })" class="px-2 sm:px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-xs sm:text-sm font-semibold hover:bg-light-primary-container transition-colors">
+                أضف للسلة
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product Card 4 -->
+          <article class="luxury-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full group">
+            <a href="product.html?id=4" class="block relative aspect-[3/4] bg-light-surface-container overflow-hidden">
+              <img src="WhatsApp Image 2026-12-02 at 9.24.40 PM.jpeg">
+              <span class="absolute top-2 right-2 sm:top-3 sm:right-3 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-light-primary text-light-on-primary font-label text-[10px] sm:text-xs">جديد</span>
+            </a>
+            <div class="p-2.5 sm:p-4 flex flex-col gap-1.5 sm:gap-2 flex-1">
+              <header class="flex flex-col gap-1">
+                <a href="product.html?id=4" class="hover:text-light-secondary">
+                  <h3 class="font-title text-sm sm:text-base lg:text-lg font-bold text-light-on-surface leading-snug line-clamp-2">طقم جلابية الواحات الذهبي</h3>
+                </a>
+                <p class="font-body text-[11px] sm:text-xs text-light-on-surface-variant">اللون: <strong class="text-light-primary">جملي</strong> <span class="hidden sm:inline">+ داخلية بيضاء</span></p>
+              </header>
+              <div class="flex items-center justify-between pt-1 mt-auto">
+                <span class="font-mono text-sm sm:text-base lg:text-lg text-light-primary font-bold tabular-nums">1,800 ج.م</span>
+                <span class="hidden sm:inline font-label text-[11px] text-light-on-surface-variant">M · L · XL</span>
+              </div>
+            </div>
+            <footer class="px-2.5 sm:px-4 pb-2.5 sm:pb-4 flex flex-col sm:grid sm:grid-cols-2 gap-1.5 sm:gap-2">
+              <button type="button" onclick="openQuickView(4)" class="px-2 sm:px-3 py-2 rounded border border-light-primary text-light-primary font-label text-xs sm:text-sm font-semibold hover:bg-light-secondary-container transition-colors">
+                معاينة سريعة
+              </button>
+              <button type="button" onclick="CartManager.addItem({ id: 4, name: 'طقم جلابية الواحات الذهبي', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB5A39yFP87nGESizxc0MbLhSpZ4VCwYI9ZS2DWe5SaccbuO9K-KoEcjofDrxeiUcAWKP_ZhvkStsuP6a5Eu_weB7F3CQTlS329kD5MS7iTq1U5Fkn3bTvo8gcK_HKd3J8MSnga2g7cbR199SUPkL63SjmXzM4eLgogoyTJNI_jqZTxSH70jHkZNIbewdh8DXm56zZCxQXfOTRn7m1LhnvNkindjxa8oHWXgxPqIzSzXOM1YGMUJA', price: 1800, color: 'جملي', size: 'L' })" class="px-2 sm:px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-xs sm:text-sm font-semibold hover:bg-light-primary-container transition-colors">
+                أضف للسلة
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose RIZQ AMER -->
+    <section id="why-us" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-10 sm:py-14 lg:py-16">
+      <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-12 flex flex-col gap-1.5">
+        <h2 class="font-headline text-2xl sm:text-3xl font-bold text-light-primary">ليه تختار رزق عامر؟</h2>
+        <p class="font-body text-sm sm:text-base text-light-on-surface-variant">نلتزم بتقديم الجلابية البلدي المصرية على أصولها، كطقم كامل من قطعتين يجمع بين الوقار والراحة.</p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 items-stretch">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 sm:p-5 flex flex-col gap-2">
+          <span class="material-symbols-outlined text-2xl sm:text-3xl text-elegant-gold" aria-hidden="true">texture</span>
+          <h3 class="font-title text-sm sm:text-base font-bold text-light-primary">خامات مختارة بعناية</h3>
+          <p class="font-body text-xs text-light-on-surface-variant leading-relaxed">أقمشة قطن وكتان مصري ناعمة تسمح بالتهوية طوال اليوم.</p>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 sm:p-5 flex flex-col gap-2">
+          <span class="material-symbols-outlined text-2xl sm:text-3xl text-elegant-gold" aria-hidden="true">workspace_premium</span>
+          <h3 class="font-title text-sm sm:text-base font-bold text-light-primary">تصميم مصري أصيل</h3>
+          <p class="font-body text-xs text-light-on-surface-variant leading-relaxed">قصة بلدي تقليدية بأكمام واسعة وفتحة صدر متقنة.</p>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 sm:p-5 flex flex-col gap-2">
+          <span class="material-symbols-outlined text-2xl sm:text-3xl text-elegant-gold" aria-hidden="true">layers</span>
+          <h3 class="font-title text-sm sm:text-base font-bold text-light-primary">طقم كامل متناسق</h3>
+          <p class="font-body text-xs text-light-on-surface-variant leading-relaxed">الجلابية الخارجية مع الداخلية البيضاء في طقم واحد متكامل.</p>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 sm:p-5 flex flex-col gap-2">
+          <span class="material-symbols-outlined text-2xl sm:text-3xl text-elegant-gold" aria-hidden="true">verified</span>
+          <h3 class="font-title text-sm sm:text-base font-bold text-light-primary">راحة وجودة في اللبس</h3>
+          <p class="font-body text-xs text-light-on-surface-variant leading-relaxed">خياطة متينة وتقفيل دقيق يدوم مع الاستخدام والغسيل.</p>
+        </div>
+        <div class="col-span-2 sm:col-span-1 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 sm:p-5 flex flex-col gap-2">
+          <span class="material-symbols-outlined text-2xl sm:text-3xl text-elegant-gold" aria-hidden="true">support_agent</span>
+          <h3 class="font-title text-sm sm:text-base font-bold text-light-primary">خدمة عملاء مميزة</h3>
+          <p class="font-body text-xs text-light-on-surface-variant leading-relaxed">استبدال مرن وشحن سريع لجميع محافظات الجمهورية.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Showcase -->
+    <section id="craft-video" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 pb-12 sm:pb-16">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center shadow-sm">
+        <div class="lg:col-span-7 relative aspect-[16/9] bg-light-primary overflow-hidden group">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOiI0qD2d5Mu5nP4mxIfNDgcGuedl1xTUELuI18kf3grz_jFfY7Uurp96Rex3VuBIAxybWcs5DG2EpSMqrj1CyWxgj7-KCsko0BDKcaAAhHMTcwO4PWbhWhvg13M9a_C4mBdWSzNKGV-NoMqtQF0tJ69tUKliF1J1viiLxqfXl2Du95lFtXpB5b5atEaZOriv-auhj4pqjMOpIGsHGQuphbBN1qUyCtZFAHsNcdE6SahzTz8fB" alt="فيديو يشرح خامة القماش وطريقة تنفيذ الجلابية البلدي" class="w-full h-full object-cover opacity-90 transition-transform duration-300 group-hover:scale-105">
+          <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center gap-3 p-4 sm:p-6 text-center">
+            <button type="button" onclick="openVideoModal()" aria-label="تشغيل فيديو شرح الخامة والتفصيل" class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-light-surface-container-lowest text-light-primary flex items-center justify-center hover:bg-soft-beige transition-transform hover:scale-110 shadow-lg">
+              <span class="material-symbols-outlined text-2xl sm:text-3xl text-light-primary">play_arrow</span>
+            </button>
+            <span class="px-3 sm:px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-xs sm:text-sm shadow">شاهد الفيديو: الخامة وطريقة التنفيذ (02:45)</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 p-5 sm:p-8 lg:p-10 flex flex-col gap-3 sm:gap-4">
+          <span class="font-label text-xs sm:text-sm text-light-secondary font-bold">جولة داخل مشغل رزق عامر</span>
+          <h2 class="font-headline text-2xl lg:text-3xl font-bold text-light-primary">الماتيريال وطريقة التنفيذ</h2>
+          <p class="font-body text-sm text-light-on-surface-variant leading-relaxed">
+            في هذا الفيديو يشرح أ. محمد رزق تفاصيل اختيار الأقمشة المصرية وطريقة تفصيل الطقم البلدي بقطعتيه:
+          </p>
+          <ul class="flex flex-col gap-2.5 text-xs sm:text-sm text-light-on-surface">
+            <li class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-light-secondary text-lg shrink-0" aria-hidden="true">check_circle</span>
+              <span><strong>نوع القماش:</strong> قطن وكتان مصري عالي التهوية للخارجية، وقطن ناعم للجلابية البيضاء الداخلية.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-light-secondary text-lg shrink-0" aria-hidden="true">check_circle</span>
+              <span><strong>طريقة التنفيذ:</strong> قصّ يدوي وتقفيل بلدي متقن بأكمام واسعة وفتحة صدر كلاسيكية مريحة.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-light-secondary text-lg shrink-0" aria-hidden="true">check_circle</span>
+              <span><strong>المتابعة المباشرة:</strong> إشراف شخصي في فرع كفر الشيخ — أبراج الصيانة.</span>
+            </li>
+          </ul>
+          <div class="pt-2">
+            <button type="button" onclick="openVideoModal()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-sm sm:text-base font-semibold hover:bg-light-primary-container transition-colors shadow">
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">play_circle</span>
+              <span>تشغيل شرح الخامة والتفصيل</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bespoke Galabiya Customizer (ورشة تفصيل الجلابية على المقاس) -->
+    <section id="bespoke-atelier" class="bg-light-surface-container-low border-y border-light-outline-variant py-10 sm:py-14 lg:py-16">
+      <div id="bespoke-atelier-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-8 sm:mb-10">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-xs sm:text-sm text-light-secondary font-bold">مشغل رزق عامر للتفصيل الخاص</span>
+            <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-light-primary">ورشة تفصيل الجلابية على مقاسك</h2>
+            <p class="font-body text-sm sm:text-base text-light-on-surface-variant max-w-prose">
+              صمّم جلابيتك البلدي الكاملة (قطعتين: خارجية + داخلية بيضاء) خطوة بخطوة؛ اختر شكل الياقة، نوع القماش، الجيوب العملية، ومقاساتك الدقيقة بالسنتيمتر.
+            </p>
+          </div>
+          <span class="font-label text-xs sm:text-sm px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-semibold self-start md:self-auto">
+            تفصيل يدوي في كفر الشيخ
+          </span>
+        </div>
+
+        <!-- Responsive Split Grid:
+             Mobile: Preview (order-1) -> Steps (order-2) -> Summary (order-3)
+             Desktop (lg:): Steps on Right (cols 1..7), Preview + Sticky Summary on Left (cols 8..12) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+          <!-- 1. Preview & Diagram Card -->
+          <div class="order-1 lg:order-none lg:col-span-5 lg:col-start-8 lg:row-start-1 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 sm:p-5 flex flex-col gap-3 sm:gap-4 shadow-sm">
+            <!-- Preview Mode Toggle -->
+            <div class="grid grid-cols-2 gap-1 p-1 rounded bg-light-surface-container">
+              <button type="button" id="preview-mode-garment" onclick="setPreviewMode('garment')" class="py-2 px-2 sm:px-3 rounded bg-light-primary text-light-on-primary font-label text-xs sm:text-sm transition-colors">
+                العرض الكامل للجلابية
+              </button>
+              <button type="button" id="preview-mode-diagram" onclick="setPreviewMode('diagram')" class="py-2 px-2 sm:px-3 rounded text-light-on-surface-variant hover:text-light-primary font-label text-xs sm:text-sm transition-colors">
+                الرسم الهندسي للمقاسات
+              </button>
+            </div>
+
+            <!-- Full Garment View -->
+            <div id="garment-preview-panel" class="relative rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container aspect-[4/3] sm:aspect-[4/4] lg:aspect-[4/4.2] lg:max-h-[410px]">
+              <img src="WhatsApp Image 2026-12-02 at 9.22.07 PM.jpeg">
+              <div class="absolute top-2.5 right-2.5 sm:top-3 sm:right-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-2 flex items-center gap-2 shadow">
+                <span id="preview-fabric-swatch" class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-soft-beige border border-light-outline shrink-0"></span>
+                <div class="flex flex-col">
+                  <span id="preview-fabric-label" class="font-label text-[11px] sm:text-xs text-light-primary font-bold">قطن مصري طويل التيلة</span>
+                  <span id="preview-collar-label" class="font-body text-[11px] sm:text-xs text-light-on-surface-variant">ياقة بلدي مقفولة</span>
+                </div>
+              </div>
+              <div class="absolute bottom-2.5 inset-x-2.5 sm:bottom-3 sm:inset-x-3 bg-light-surface-container-lowest border border-light-outline-variant rounded px-3 py-1.5 sm:py-2 flex items-center justify-between text-[11px] sm:text-xs">
+                <span class="font-label text-light-primary font-bold">طقم كامل قطعتين (خارجية + داخلية)</span>
+                <span id="preview-pockets-count" class="font-label text-light-secondary">1 تفصيلة</span>
+              </div>
+            </div>
+
+            <!-- Technical Measurement Diagram View -->
+            <div id="diagram-preview-panel" class="hidden rounded-md border border-light-outline-variant bg-light-surface-container-low p-3 sm:p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-xs sm:text-sm font-bold text-light-primary">مخطط المقاسات بالسنتيمتر (سم)</span>
+                <span class="font-label text-[11px] sm:text-xs text-light-secondary">مرّر على أي مقاس لتحديده</span>
+              </div>
+
+              <svg viewBox="0 0 320 380" class="w-full h-auto max-h-[300px] sm:max-h-[360px]" role="img" aria-label="الرسم الهندسي لمقاسات الجلابية البلدي">
+                <path d="M120 42 L60 72 L24 148 L66 164 L84 122 L84 348 L236 348 L236 122 L254 164 L296 148 L260 72 L200 42 Q160 56 120 42 Z" fill="#F7F2E9" stroke="#493426" stroke-width="2" stroke-linejoin="round"></path>
+                <path d="M138 46 Q160 66 182 46 L160 112 Z" fill="#FFFFFF" stroke="#B89A68" stroke-width="1.5"></path>
+
+                <g id="diag-shoulder" class="transition-opacity opacity-70">
+                  <line x1="60" y1="62" x2="260" y2="62" stroke="#493426" stroke-width="2" stroke-dasharray="4 3"></line>
+                  <circle cx="60" cy="62" r="4" fill="#493426"></circle>
+                  <circle cx="260" cy="62" r="4" fill="#493426"></circle>
+                  <rect x="116" y="48" width="88" height="22" rx="4" fill="#493426"></rect>
+                  <text x="160" y="63" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="Cairo, sans-serif">عرض الكتف: <tspan id="svg-shoulder-val">48</tspan> سم</text>
+                </g>
+
+                <g id="diag-chest" class="transition-opacity opacity-70">
+                  <line x1="84" y1="138" x2="236" y2="138" stroke="#735A2E" stroke-width="2" stroke-dasharray="4 3"></line>
+                  <circle cx="84" cy="138" r="4" fill="#735A2E"></circle>
+                  <circle cx="236" cy="138" r="4" fill="#735A2E"></circle>
+                  <rect x="110" y="124" width="100" height="22" rx="4" fill="#735A2E"></rect>
+                  <text x="160" y="139" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="Cairo, sans-serif">محيط الصدر: <tspan id="svg-chest-val">116</tspan> سم</text>
+                </g>
+
+                <g id="diag-sleeve" class="transition-opacity opacity-70">
+                  <line x1="264" y1="76" x2="298" y2="152" stroke="#493426" stroke-width="2"></line>
+                  <circle cx="264" cy="76" r="4" fill="#493426"></circle>
+                  <circle cx="298" cy="152" r="4" fill="#493426"></circle>
+                  <rect x="214" y="170" width="94" height="22" rx="4" fill="#493426"></rect>
+                  <text x="261" y="185" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="Cairo, sans-serif">طول الكم: <tspan id="svg-sleeve-val">63</tspan> سم</text>
+                </g>
+
+                <g id="diag-length" class="transition-opacity opacity-70">
+                  <line x1="160" y1="160" x2="160" y2="348" stroke="#493426" stroke-width="2" stroke-dasharray="5 3"></line>
+                  <circle cx="160" cy="160" r="4" fill="#493426"></circle>
+                  <circle cx="160" cy="348" r="4" fill="#493426"></circle>
+                  <rect x="108" y="246" width="104" height="22" rx="4" fill="#493426"></rect>
+                  <text x="160" y="261" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="Cairo, sans-serif">الطول الكلي: <tspan id="svg-length-val">148</tspan> سم</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- 2. Step-by-Step Controls Column -->
+          <div class="order-2 lg:order-none lg:col-span-7 lg:col-start-1 lg:row-start-1 lg:row-span-2 flex flex-col gap-4 sm:gap-6">
+            <!-- Step 1: Collar Style -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 sm:p-5 flex flex-col gap-3 shadow-sm">
+              <div class="flex items-center justify-between">
+                <h3 class="font-headline text-base sm:text-lg font-bold text-light-primary">1. شكل الياقة والفتحة</h3>
+                <span class="font-label text-xs text-light-secondary font-semibold">اختر التصميم</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3" id="collar-options">
+                <button type="button" onclick="selectCollar('ياقة بلدي مقفولة', 0, false, this)" class="collar-card text-right p-3.5 sm:p-4 rounded-md border-2 border-light-primary bg-light-surface-container-low flex flex-col gap-1.5 transition-colors">
+                  <span class="font-title text-sm font-bold text-light-primary">ياقة بلدي مقفولة</span>
+                  <span class="font-body text-xs text-light-on-surface-variant">قصة كلاسيكية مريحة</span>
+                  <span class="font-label text-xs text-light-secondary font-bold">السعر الأساسي</span>
+                </button>
+
+                <button type="button" onclick="selectCollar('رقبة مفتوحة بزراير صدف/خشب', 120, false, this)" class="collar-card text-right p-3.5 sm:p-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary flex flex-col gap-1.5 transition-colors">
+                  <span class="font-title text-sm font-bold text-light-primary">رقبة مفتوحة بزراير</span>
+                  <span class="font-body text-xs text-light-on-surface-variant">تُظهر الداخلية البيضاء</span>
+                  <span class="font-label text-xs text-light-secondary font-bold">+120 ج.م</span>
+                </button>
+
+                <button type="button" onclick="selectCollar('تطريز يدوي وقيطان على الصدر', 280, true, this)" class="collar-card text-right p-3.5 sm:p-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary flex flex-col gap-1.5 transition-colors">
+                  <span class="font-title text-sm font-bold text-light-primary">تطريز يدوي وقيطان</span>
+                  <span class="font-body text-xs text-light-on-surface-variant">شغل يدوي للمناسبات</span>
+                  <span class="font-label text-xs text-light-secondary font-bold">+280 ج.م</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Fabric & Season Selection -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 sm:p-5 flex flex-col gap-3 shadow-sm">
+              <div class="flex items-center justify-between">
+                <h3 class="font-headline text-base sm:text-lg font-bold text-light-primary">2. القماش والموسم</h3>
+                <span class="font-label text-xs text-light-secondary font-semibold">أقمشة مصرية مختارة</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3" id="fabric-options">
+                <button type="button" onclick="selectFabric('قطن مصري طويل التيلة', 1950, 'bg-soft-beige', this)" class="fabric-card text-right p-3.5 sm:p-4 rounded-md border-2 border-light-primary bg-light-surface-container-low flex flex-col gap-1.5 transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-soft-beige border border-light-outline"></span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-xs">صيفي بارد</span>
+                  </div>
+                  <span class="font-title text-sm font-bold text-light-primary">قطن مصري طويل التيلة</span>
+                  <span class="font-body text-xs text-light-on-surface-variant">نسيج مسامي خفيف</span>
+                  <span class="font-label text-xs text-light-secondary font-bold">1,950 ج.م</span>
+                </button>
+
+                <button type="button" onclick="selectFabric('كتان بلدي طبيعي', 2200, 'bg-light-surface-container-highest', this)" class="fabric-card text-right p-3.5 sm:p-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary flex flex-col gap-1.5 transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-light-surface-container-highest border border-light-outline"></span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-xs">صيفي بارد</span>
+                  </div>
+                  <span class="font-title text-sm font-bold text-light-primary">كتان بلدي طبيعي</span>
+                  <span class="font-body text-xs text-light-on-surface-variant">ملمس طبيعي فخم</span>
+                  <span class="font-label text-xs text-light-secondary font-bold">+250 ج.م</span>
+                </button>
+
+                <button type="button" onclick="selectFabric('جوخ صوفي شتوي', 2400, 'bg-deep-brown', this)" class="fabric-card text-right p-3.5 sm:p-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary flex flex-col gap-1.5 transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-deep-brown border border-light-outline"></span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-xs">شتوي تقيل</span>
+                  </div>
+                  <span class="font-title text-sm font-bold text-light-primary">جوخ صوفي شتوي</span>
+                  <span class="font-body text-xs text-light-on-surface-variant">ثقيل ودافئ للمناسبات</span>
+                  <span class="font-label text-xs text-light-secondary font-bold">+450 ج.م</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 3: Pockets & Details -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 sm:p-5 flex flex-col gap-3 shadow-sm">
+              <div class="flex items-center justify-between">
+                <h3 class="font-headline text-base sm:text-lg font-bold text-light-primary">3. الجيوب والتفاصيل العملية</h3>
+                <span class="font-label text-xs text-light-secondary font-semibold">تحديد متعدد</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3">
+                <label class="p-3 rounded-md border border-light-outline-variant bg-light-surface-container-low flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" checked data-pocket-name="جيب جانبي مخفي" data-pocket-price="0" class="rounded text-light-primary focus:ring-light-primary shrink-0">
+                  <div class="flex flex-col">
+                    <span class="font-title text-sm font-bold text-light-primary">جيب جانبي مخفي</span>
+                    <span class="font-body text-xs text-light-on-surface-variant">خياطة جانبية غير ظاهرة — مشمول</span>
+                  </div>
+                </label>
+
+                <label class="p-3 rounded-md border border-light-outline-variant bg-light-surface-container-low flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" data-pocket-name="جيب صدر كلاسيكي" data-pocket-price="60" class="rounded text-light-primary focus:ring-light-primary shrink-0">
+                  <div class="flex flex-col">
+                    <span class="font-title text-sm font-bold text-light-primary">جيب صدر كلاسيكي (+60 ج.م)</span>
+                    <span class="font-body text-xs text-light-on-surface-variant">متناسق مع قصة فتحة الصدر</span>
+                  </div>
+                </label>
+
+                <label class="p-3 rounded-md border border-light-outline-variant bg-light-surface-container-low flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" data-pocket-name="جيب داخلي آمن" data-pocket-price="90" class="rounded text-light-primary focus:ring-light-primary shrink-0">
+                  <div class="flex flex-col">
+                    <span class="font-title text-sm font-bold text-light-primary">جيب داخلي آمن (+90 ج.م)</span>
+                    <span class="font-body text-xs text-light-on-surface-variant">لحفظ الهاتف والمحفظة بأمان</span>
+                  </div>
+                </label>
+
+                <label class="p-3 rounded-md border border-light-outline-variant bg-light-surface-container-low flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" data-pocket-name="أساور أكمام بزرار" data-pocket-price="80" class="rounded text-light-primary focus:ring-light-primary shrink-0">
+                  <div class="flex flex-col">
+                    <span class="font-title text-sm font-bold text-light-primary">أساور أكمام بزرار (+80 ج.م)</span>
+                    <span class="font-body text-xs text-light-on-surface-variant">تحكم عملي في اتساع الكم</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 4: Measurements -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 sm:p-5 flex flex-col gap-3 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <h3 class="font-headline text-base sm:text-lg font-bold text-light-primary">4. المقاسات والتفصيل</h3>
+                <div class="grid grid-cols-2 gap-1 p-1 rounded bg-light-surface-container self-start sm:self-auto">
+                  <button type="button" id="size-mode-std" onclick="setSizeMode('standard')" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-xs font-bold">مقاسات جاهزة</button>
+                  <button type="button" id="size-mode-custom" onclick="setSizeMode('custom')" class="px-3 py-1.5 rounded text-light-on-surface-variant font-label text-xs">تفصيل على المقاس</button>
+                </div>
+              </div>
+
+              <!-- Standard Sizes Panel -->
+              <div id="standard-sizes-panel" class="flex flex-col gap-3">
+                <div class="grid grid-cols-3 sm:grid-cols-5 gap-2">
+                  <button type="button" onclick="pickStdSize('M', this)" class="std-size-btn py-2.5 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-sm font-bold">M</button>
+                  <button type="button" onclick="pickStdSize('L', this)" class="std-size-btn py-2.5 rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-sm font-bold">L</button>
+                  <button type="button" onclick="pickStdSize('XL', this)" class="std-size-btn py-2.5 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-sm font-bold">XL</button>
+                  <button type="button" onclick="pickStdSize('XXL', this)" class="std-size-btn py-2.5 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-sm font-bold">XXL</button>
+                  <button type="button" onclick="pickStdSize('XXXL', this)" class="std-size-btn py-2.5 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-sm font-bold">XXXL</button>
+                </div>
+                <p class="font-body text-xs text-light-on-surface-variant">قصة مصرية مريحة وفضفاضة، والقطعة الداخلية البيضاء تُفصّل متناسبة تلقائيًا مع المقاس المختار.</p>
+              </div>
+
+              <!-- Custom Measurements Panel -->
+              <div id="custom-sizes-panel" class="hidden flex flex-col gap-3">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex flex-col gap-1" onmouseenter="highlightDiagram('length')" onmouseleave="highlightDiagram(null)">
+                    <span class="font-label text-xs text-light-on-surface font-semibold">الطول الكلي (سم)</span>
+                    <div class="flex items-center border border-light-outline-variant rounded bg-light-surface-container-low">
+                      <button type="button" onclick="stepMeasure('m-length', -1)" class="px-3 py-2 font-title text-base font-bold text-light-primary">-</button>
+                      <input id="m-length" type="number" min="120" max="175" value="148" onfocus="highlightDiagram('length')" oninput="syncDiagramVals()" class="w-full text-center bg-transparent border-0 font-label text-base tabular-nums focus:ring-0">
+                      <button type="button" onclick="stepMeasure('m-length', 1)" class="px-3 py-2 font-title text-base font-bold text-light-primary">+</button>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col gap-1" onmouseenter="highlightDiagram('shoulder')" onmouseleave="highlightDiagram(null)">
+                    <span class="font-label text-xs text-light-on-surface font-semibold">عرض الكتف (سم)</span>
+                    <div class="flex items-center border border-light-outline-variant rounded bg-light-surface-container-low">
+                      <button type="button" onclick="stepMeasure('m-shoulder', -1)" class="px-3 py-2 font-title text-base font-bold text-light-primary">-</button>
+                      <input id="m-shoulder" type="number" min="38" max="65" value="48" onfocus="highlightDiagram('shoulder')" oninput="syncDiagramVals()" class="w-full text-center bg-transparent border-0 font-label text-base tabular-nums focus:ring-0">
+                      <button type="button" onclick="stepMeasure('m-shoulder', 1)" class="px-3 py-2 font-title text-base font-bold text-light-primary">+</button>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col gap-1" onmouseenter="highlightDiagram('sleeve')" onmouseleave="highlightDiagram(null)">
+                    <span class="font-label text-xs text-light-on-surface font-semibold">طول الكم (سم)</span>
+                    <div class="flex items-center border border-light-outline-variant rounded bg-light-surface-container-low">
+                      <button type="button" onclick="stepMeasure('m-sleeve', -1)" class="px-3 py-2 font-title text-base font-bold text-light-primary">-</button>
+                      <input id="m-sleeve" type="number" min="50" max="75" value="63" onfocus="highlightDiagram('sleeve')" oninput="syncDiagramVals()" class="w-full text-center bg-transparent border-0 font-label text-base tabular-nums focus:ring-0">
+                      <button type="button" onclick="stepMeasure('m-sleeve', 1)" class="px-3 py-2 font-title text-base font-bold text-light-primary">+</button>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col gap-1" onmouseenter="highlightDiagram('chest')" onmouseleave="highlightDiagram(null)">
+                    <span class="font-label text-xs text-light-on-surface font-semibold">محيط الصدر (سم)</span>
+                    <div class="flex items-center border border-light-outline-variant rounded bg-light-surface-container-low">
+                      <button type="button" onclick="stepMeasure('m-chest', -1)" class="px-3 py-2 font-title text-base font-bold text-light-primary">-</button>
+                      <input id="m-chest" type="number" min="90" max="155" value="116" onfocus="highlightDiagram('chest')" oninput="syncDiagramVals()" class="w-full text-center bg-transparent border-0 font-label text-base tabular-nums focus:ring-0">
+                      <button type="button" onclick="stepMeasure('m-chest', 1)" class="px-3 py-2 font-title text-base font-bold text-light-primary">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Fit Helper -->
+              <div class="border-t border-light-outline-variant pt-3 flex flex-col gap-2">
+                <span class="font-title text-xs font-bold text-light-primary">احسب مقاسي المقترح</span>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-end">
+                  <label class="flex flex-col gap-1">
+                    <span class="font-body text-xs text-light-on-surface-variant">الطول (سم)</span>
+                    <input id="helper-height" type="number" placeholder="مثال: 176" class="rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-2 text-base sm:text-sm">
+                  </label>
+                  <label class="flex flex-col gap-1">
+                    <span class="font-body text-xs text-light-on-surface-variant">الوزن (كجم)</span>
+                    <input id="helper-weight" type="number" placeholder="مثال: 82" class="rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-2 text-base sm:text-sm">
+                  </label>
+                  <button type="button" onclick="suggestFit()" class="py-2.5 px-3 rounded border border-light-primary text-light-primary font-label text-xs sm:text-sm font-bold hover:bg-light-secondary-container transition-colors">
+                    اقتراح المقاس
+                  </button>
+                </div>
+                <p id="helper-result" class="hidden font-body text-xs text-success font-semibold"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Summary Card (Order 3 on Mobile, Sticky Below Preview on Desktop) -->
+          <div class="order-3 lg:order-none lg:col-span-5 lg:col-start-8 lg:row-start-2 lg:sticky lg:top-24 bg-light-primary text-light-on-primary rounded-lg p-5 flex flex-col gap-3 shadow-md">
+            <div class="flex items-center justify-between border-b border-light-primary-container pb-2.5">
+              <h3 class="font-title text-base font-bold text-light-on-primary">ملخص التفصيلة المختارة</h3>
+              <span id="summary-days" class="font-label text-xs px-2.5 py-1 rounded-full bg-light-primary-container text-soft-beige">3–5 أيام عمل</span>
+            </div>
+
+            <div class="flex flex-col gap-1.5 text-xs text-soft-beige">
+              <div class="flex justify-between gap-2">
+                <span>الياقة والفتحة:</span>
+                <span id="sum-collar" class="text-light-on-primary font-semibold text-left">ياقة بلدي مقفولة</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span>القماش والموسم:</span>
+                <span id="sum-fabric" class="text-light-on-primary font-semibold text-left">قطن مصري طويل التيلة</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span>الجيوب والتفاصيل:</span>
+                <span id="sum-pockets" class="text-light-on-primary font-semibold text-left">جيب جانبي مخفي</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span>المقاس:</span>
+                <span id="sum-size" class="text-light-on-primary font-semibold text-left">مقاس جاهز (L)</span>
+              </div>
+            </div>
+
+            <div class="flex items-baseline justify-between border-t border-light-primary-container pt-3">
+              <span class="font-title text-sm text-soft-beige">إجمالي تكلفة التفصيل</span>
+              <span id="sum-total-price" class="font-headline text-2xl font-bold text-light-on-primary tabular-nums">1,950 ج.م</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button type="button" onclick="addBespokeToCart()" class="py-3 px-3 rounded bg-soft-beige text-light-primary font-label text-sm font-bold hover:bg-pure-white transition-colors">
+                إضافة التفصيلة للسلة
+              </button>
+              <a id="whatsapp-order-link" href="#" target="_blank" rel="noopener noreferrer" class="py-3 px-3 rounded border border-soft-beige text-light-on-primary text-center font-label text-sm font-semibold hover:bg-light-primary-container transition-colors">
+                إرسال على واتساب
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Branch Booking & Inquiries -->
+    <section id="branch-booking" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-10 sm:py-14 lg:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+        <div class="lg:col-span-5 bg-light-primary text-light-on-primary rounded-lg p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 shadow-md">
+          <div class="flex flex-col gap-2.5">
+            <span class="font-label text-xs text-soft-beige font-bold">تفضل بزيارتنا</span>
+            <h2 class="font-headline text-2xl lg:text-3xl font-bold text-light-on-primary">فرع كفر الشيخ — عند أبراج الصيانة</h2>
+            <p class="font-body text-sm text-soft-beige leading-relaxed">
+              يسعدنا استقبالكم لمعاينة الخامات والألوان على الطبيعة واختيار المقاس المناسب لطقمك الكامل تحت إشراف أ. محمد رزق.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-3 border-t border-light-primary-container pt-5 text-sm">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-soft-beige text-xl shrink-0" aria-hidden="true">location_on</span>
+              <span>كفر الشيخ — عند أبراج الصيانة</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-soft-beige text-xl shrink-0" aria-hidden="true">person</span>
+              <span>إدارة: أ. محمد رزق</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-soft-beige text-xl shrink-0" aria-hidden="true">call</span>
+              <a href="tel:01013350062" class="font-mono font-bold text-light-on-primary hover:underline" dir="ltr">01013350062</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-soft-beige text-xl shrink-0" aria-hidden="true">schedule</span>
+              <span class="text-soft-beige text-xs">يوميًا من ١٠ صباحًا حتى ١١ مساءً</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 shadow-sm">
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-2xl font-bold text-light-primary">احجز طقمك بالاسم والمقاس واللون</h2>
+            <p class="font-body text-xs sm:text-sm text-light-on-surface-variant">سجّل بياناتك وسيتواصل معك أ. محمد رزق لتأكيد الحجز أو الاستلام من فرع كفر الشيخ.</p>
+          </div>
+
+          <form id="booking-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-xs text-light-on-surface font-semibold">الاسم الكامل</span>
+              <input id="bk-name" type="text" required placeholder="أدخل اسمك" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-2.5 text-base sm:text-sm text-light-on-surface focus:border-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-xs text-light-on-surface font-semibold">رقم الهاتف</span>
+              <input id="bk-phone" type="tel" required placeholder="010xxxxxxxx" dir="ltr" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-2.5 text-base sm:text-sm text-light-on-surface text-right focus:border-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-xs text-light-on-surface font-semibold">المقاس المطلوب</span>
+              <select id="bk-size" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-2.5 text-base sm:text-sm text-light-on-surface focus:border-light-primary">
+                <option value="M">M</option>
+                <option value="L" selected>L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-xs text-light-on-surface font-semibold">لون الجلابية الخارجية</span>
+              <select id="bk-color" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-2.5 text-base sm:text-sm text-light-on-surface focus:border-light-primary">
+                <option value="بني داكن">بني داكن (+ داخلية بيضاء)</option>
+                <option value="بيج رملي">بيج رملي (+ داخلية بيضاء)</option>
+                <option value="كحلي غامق">كحلي غامق (+ داخلية بيضاء)</option>
+                <option value="جملي">جملي (+ داخلية بيضاء)</option>
+                <option value="زيتوني">زيتوني (+ داخلية بيضاء)</option>
+                <option value="رمادي فحمي">رمادي فحمي (+ داخلية بيضاء)</option>
+              </select>
+            </label>
+
+            <div class="sm:col-span-2 flex flex-col gap-2 pt-2">
+              <button type="submit" class="w-full py-3.5 rounded bg-light-primary text-light-on-primary font-label text-base font-bold hover:bg-light-primary-container transition-colors shadow">
+                إرسال طلب الحجز والاستفسار
+              </button>
+              <p id="booking-confirm" class="hidden font-body text-xs text-success text-center font-bold">
+                تم استلام طلبك بنجاح! سيتواصل معك أ. محمد رزق على رقمك قريبًا، أو تفضل بزيارتنا في كفر الشيخ — عند أبراج الصيانة.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer id="footer" class="bg-light-primary text-light-on-primary pt-12 sm:pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-light-primary-container">
+      <div class="sm:col-span-2 flex flex-col gap-3">
+        <div class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded bg-soft-beige text-light-primary flex items-center justify-center font-display text-xl font-bold">ر</span>
+          <span class="font-display text-xl font-bold text-light-on-primary">رزق عامر | RIZQ AMER</span>
+        </div>
+        <p class="font-body text-sm text-soft-beige max-w-md leading-relaxed">
+          أصالة مصرية.. وأناقة تليق بيك. علامة مصرية متخصصة في تقديم أطقم الجلاليب البلدي الرجالية الكاملة (قطعتين: جلابية خارجية ملونة + جلابية بيضاء داخلية).
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-base font-bold text-soft-beige">روابط سريعة</h3>
+        <a href="index.html" class="font-body text-sm text-soft-beige hover:text-light-on-primary transition-colors">الرئيسية</a>
+        <a href="catalog.html" class="font-body text-sm text-soft-beige hover:text-light-on-primary transition-colors">المتجر والكتالوج</a>
+        <a href="product.html?id=1" class="font-body text-sm text-soft-beige hover:text-light-on-primary transition-colors">طقم الصعيدي الفاخر</a>
+        <a href="#bespoke-atelier" class="font-body text-sm text-soft-beige hover:text-light-on-primary transition-colors">تفصيل على المقاس</a>
+        <a href="#why-us" class="font-body text-sm text-soft-beige hover:text-light-on-primary transition-colors">عن رزق عامر</a>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-base font-bold text-soft-beige">تواصل معنا</h3>
+        <p class="font-body text-sm text-soft-beige">إدارة: أ. محمد رزق</p>
+        <p class="font-body text-sm text-soft-beige">كفر الشيخ — أبراج الصيانة</p>
+        <a href="tel:01013350062" class="font-mono text-sm text-soft-beige hover:underline font-bold" dir="ltr">01013350062</a>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-soft-beige text-center sm:text-right">
+      <p>© 2026 رزق عامر — جميع الحقوق محفوظة</p>
+      <p>طقم كامل قطعتين · صناعة مصرية خالصة</p>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div id="quick-view-modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-3 sm:p-4">
+    <div class="modal-content bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-2xl w-full overflow-hidden grid grid-cols-1 md:grid-cols-2 shadow-2xl">
+      <div class="aspect-[4/3] md:aspect-[3/4] max-h-[240px] md:max-h-none bg-light-surface-container relative">
+        <img id="qv-img" src="" alt="معاينة الطقم" class="w-full h-full object-cover object-top">
+        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-xs">طقم كامل قطعتين</span>
+      </div>
+      <div class="p-4 sm:p-6 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-start justify-between gap-2">
+            <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-xs">أصالة مصرية</span>
+            <button type="button" onclick="closeQuickView()" aria-label="إغلاق" class="w-8 h-8 rounded-full hover:bg-light-surface-container-high flex items-center justify-center">
+              <span class="material-symbols-outlined text-lg">close</span>
+            </button>
+          </div>
+          <h3 id="qv-title" class="font-headline text-lg sm:text-xl font-bold text-light-primary"></h3>
+          <p id="qv-desc" class="font-body text-xs text-light-on-surface-variant"></p>
+          <div class="pt-1">
+            <span id="qv-price" class="font-mono text-xl text-light-primary font-bold tabular-nums"></span>
+          </div>
+          <p class="font-body text-xs text-light-on-surface bg-light-surface-container p-2.5 rounded border border-light-outline-variant">
+            يشمل الطقم الجلابية البلدي الخارجية والجلابية البيضاء الداخلية القطنية معًا.
+          </p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <button type="button" id="qv-add-btn" class="w-full py-3 rounded bg-light-primary text-light-on-primary font-label text-sm sm:text-base font-bold hover:bg-light-primary-container transition-colors">أضف الطقم للسلة</button>
+          <a id="qv-details-link" href="product.html" class="w-full py-2.5 rounded border border-light-primary text-light-primary text-center font-label text-xs sm:text-sm font-semibold hover:bg-light-secondary-container transition-colors">عرض التفاصيل الكاملة</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div id="video-modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-3 sm:p-4">
+    <div class="modal-content bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-3xl w-full overflow-hidden flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4 border-b border-light-outline-variant">
+        <h3 class="font-headline text-base sm:text-xl font-bold text-light-primary">شرح الخامة وطريقة تنفيذ الجلابية البلدي — رزق عامر</h3>
+        <button type="button" onclick="closeVideoModal()" aria-label="إغلاق الفيديو" class="w-9 h-9 rounded-full hover:bg-light-surface-container-high flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div class="relative aspect-[16/9] bg-light-primary flex items-center justify-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOiI0qD2d5Mu5nP4mxIfNDgcGuedl1xTUELuI18kf3grz_jFfY7Uurp96Rex3VuBIAxybWcs5DG2EpSMqrj1CyWxgj7-KCsko0BDKcaAAhHMTcwO4PWbhWhvg13M9a_C4mBdWSzNKGV-NoMqtQF0tJ69tUKliF1J1viiLxqfXl2Du95lFtXpB5b5atEaZOriv-auhj4pqjMOpIGsHGQuphbBN1qUyCtZFAHsNcdE6SahzTz8fB" alt="عرض تفصيلي لخامة القطن والكتان المصري" class="w-full h-full object-cover opacity-80">
+        <div class="absolute inset-0 bg-black/45 flex flex-col items-center justify-center gap-2.5 sm:gap-3 p-4 sm:p-6 text-center">
+          <span class="px-3 sm:px-4 py-1 sm:py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-xs sm:text-sm">شرح أ. محمد رزق — كفر الشيخ، أبراج الصيانة</span>
+          <p class="font-body text-xs sm:text-sm text-pure-white max-w-lg">خامات قطن وكتان مصري طبيعي 100%، وتقفيل بلدي أصيل لجلابية خارجية ملونة مع جلابية بيضاء داخلية.</p>
+          <a href="tel:01013350062" class="mt-1 px-5 py-2 rounded-full bg-elegant-gold text-light-primary font-label text-xs sm:text-sm font-bold hover:bg-white transition-colors">للاستفسار المباشر: 01013350062</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50 bg-black/50 flex justify-end">
+    <div id="cart-drawer-panel" class="bg-light-surface-container-lowest w-full max-w-md h-full flex flex-col justify-between border-r border-light-outline-variant p-4 sm:p-6 shadow-2xl">
+      <!-- Cart Header -->
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-light-primary text-2xl">shopping_bag</span>
+          <h3 class="font-headline text-xl sm:text-2xl font-bold text-light-primary">سلة الطلبات</h3>
+        </div>
+        <button type="button" id="close-cart-btn" aria-label="إغلاق السلة" class="w-9 h-9 rounded-full hover:bg-light-surface-container-high flex items-center justify-center text-light-on-surface-variant transition-colors">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div id="cart-items-list" class="flex-1 overflow-y-auto py-4 flex flex-col gap-3">
+        <!-- Injected via js/main.js -->
+      </div>
+
+      <!-- Cart Footer & Checkout -->
+      <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-3 bg-light-surface-container-lowest">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-base text-light-on-surface font-semibold">إجمالي الطلب:</span>
+          <span id="cart-subtotal-price" class="font-headline text-2xl text-light-primary font-bold tabular-nums">0 ج.م</span>
+        </div>
+        <p class="font-body text-xs text-light-on-surface-variant">جميع الأطقم تُباع كطقم كامل قطعتين (جلابية خارجية + جلابية داخلية بيضاء).</p>
+        
+        <div class="flex flex-col gap-2 pt-1">
+          <a id="cart-whatsapp-btn" href="https://wa.me/201013350062" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded bg-[#2E5E4E] hover:bg-[#23493d] text-white text-center font-label text-sm sm:text-base font-bold flex items-center justify-center gap-2 transition-colors shadow">
+            <span class="material-symbols-outlined text-xl">chat</span>
+            <span>تأكيد الطلب عبر واتساب</span>
+          </a>
+          <a href="tel:01013350062" class="w-full py-3 px-4 rounded border border-light-primary text-light-primary text-center font-label text-xs sm:text-sm font-semibold hover:bg-light-secondary-container transition-colors flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-lg">call</span>
+            <span>اتصال مباشر: أ. محمد رزق (01013350062)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Smart Mobile Sticky Bottom Bar (Appears only while viewing Bespoke Atelier) -->
+  <div id="mobile-atelier-bar" class="lg:hidden bar-hidden fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-4 py-2.5 flex items-center justify-between gap-2 shadow-lg">
+    <div class="flex flex-col">
+      <span id="mob-total-price" class="font-title text-sm sm:text-base font-bold text-light-primary tabular-nums">1,950 ج.م</span>
+      <span id="mob-days" class="font-label text-[11px] text-light-on-surface-variant">3–5 أيام عمل</span>
+    </div>
+    <div class="flex items-center gap-1.5">
+      <button type="button" onclick="addBespokeToCart()" class="px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-xs sm:text-sm font-bold">أضف للسلة</button>
+      <a id="mob-wa-link" href="https://wa.me/201013350062" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded border border-light-primary text-light-primary font-label text-xs sm:text-sm font-bold">واتساب</a>
+    </div>
+  </div>
+
+  <!-- Firebase SDK Integration -->
+  <script type="module" src="js/firebase-config.js"></script>
+  <!-- Unified JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
